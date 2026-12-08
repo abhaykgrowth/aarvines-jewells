@@ -1,0 +1,106 @@
+{
+ "prepared_for": "Client enquiry (WhatsApp)",
+ "date_label": "4 December 2026",
+ "subtitle": "Estimated from reference photos",
+ "item_summary": "Items: 4 reference designs, customised in <b>18K rose gold</b> with <b>lab-grown diamonds</b>. Delivery requested by January.",
+ "karat": "18K",
+ "gold_rate": 9717,
+ "gold_rate_note": "Gold rate source: IBJA benchmark via aarvinesjewells.com/gold-rate-today, as of Friday, 4 December 2026 at 01:00 pm — subject to daily change. Rose gold is quoted at the standard 18K rate.",
+ "making_per_g": 1500,
+ "gst": 0.03,
+ "mode": "combined",
+ "items": [
+  {
+   "title": "Design 1 — Swirl Pavé Earrings (pair)",
+   "short": "Design 1 · Swirl Pavé Earrings",
+   "subtitle": "Interlocking leaf/comma studs, fully pavé-set",
+   "nw": 9.0,
+   "nw_range": [
+    7,
+    12
+   ],
+   "stones": [
+    {
+     "label": "~280 pavé rounds, ~1.0–1.3 mm",
+     "category": "Lab-grown diamonds",
+     "ct": 1.6,
+     "ct_range": [
+      1.2,
+      2.2
+     ],
+     "rate": 15000,
+     "note": "~280 pavé rounds, ~1.0–1.3 mm"
+    }
+   ]
+  },
+  {
+   "title": "Design 2 — Moving-Diamond Bar Necklace",
+   "short": "Design 2 · Moving-Diamond Bar Necklace",
+   "subtitle": "Fine chain, 4 station diamonds, bar with 3 floating stones",
+   "nw": 5.5,
+   "nw_range": [
+    4,
+    8
+   ],
+   "stones": [
+    {
+     "label": "3 moving rounds ~3 mm + 4 station rounds ~2.2 mm + bar edge pavé",
+     "category": "Lab-grown diamonds",
+     "ct": 0.6,
+     "ct_range": [
+      0.45,
+      1.0
+     ],
+     "rate": 15000,
+     "note": "3 moving rounds ~3 mm + 4 station rounds ~2.2 mm + bar edge pavé"
+    }
+   ]
+  },
+  {
+   "title": "Design 3 — Marquise Starburst Drop Earrings (pair)",
+   "short": "Design 3 · Marquise Starburst Drop Earrings",
+   "subtitle": "Marquise petal flower on a pavé huggie top",
+   "nw": 9.0,
+   "nw_range": [
+    7,
+    12
+   ],
+   "stones": [
+    {
+     "label": "~16 marquise ~6×3 mm (≈2.8 ct) + ~60 rounds (≈0.6 ct)",
+     "category": "Lab-grown diamonds",
+     "ct": 3.4,
+     "ct_range": [
+      2.5,
+      5
+     ],
+     "rate": 15000,
+     "note": "~16 marquise ~6×3 mm (≈2.8 ct) + ~60 rounds (≈0.6 ct)"
+    }
+   ]
+  },
+  {
+   "title": "Design 4 — Multi-Row Cage Hoop Earrings (pair)",
+   "short": "Design 4 · Multi-Row Cage Hoop Earrings",
+   "subtitle": "Six sweeping rows of shared-prong rounds",
+   "nw": 10.0,
+   "nw_range": [
+    8,
+    14
+   ],
+   "stones": [
+    {
+     "label": "~240 rounds ~1.5–2 mm in 6 rows",
+     "category": "Lab-grown diamonds",
+     "ct": 3.5,
+     "ct_range": [
+      2.5,
+      5
+     ],
+     "rate": 15000,
+     "note": "~240 rounds ~1.5–2 mm in 6 rows"
+    }
+   ]
+  }
+ ]
+}
